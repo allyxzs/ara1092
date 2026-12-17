@@ -1,0 +1,10 @@
+{
+  "neighborhoods": [
+    {"name": "Centro Alto", "households": 4200, "water_coverage_pct": 98, "sewage_coverage_pct": 94, "loss_pct": 12, "septic_tank_pct": 2},
+    {"name": "Vila Ribeira", "households": 3100, "water_coverage_pct": 86, "sewage_coverage_pct": 58, "loss_pct": 31, "septic_tank_pct": 24},
+    {"name": "Jardim Norte", "households": 2650, "water_coverage_pct": 92, "sewage_coverage_pct": 77, "loss_pct": 22, "septic_tank_pct": 11},
+    {"name": "Porto Velho", "households": 1980, "water_coverage_pct": 74, "sewage_coverage_pct": 41, "loss_pct": 38, "septic_tank_pct": 33},
+    {"name": "Serra Clara", "households": 1540, "water_coverage_pct": 88, "sewage_coverage_pct": 66, "loss_pct": 27, "septic_tank_pct": 19},
+    {"name": "Lagoa Seca", "households": 1120, "water_coverage_pct": 63, "sewage_coverage_pct": 29, "loss_pct": 44, "septic_tank_pct": 41}
+  ]
+}
